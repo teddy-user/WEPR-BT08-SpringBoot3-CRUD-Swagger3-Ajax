@@ -1,0 +1,24 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Local runtime database & uploaded files
+data/
+uploads/
+
+# IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+.settings/
+.classpath
+.project
+.vscode/
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
